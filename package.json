@@ -24,32 +24,32 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.10",
-    "@astrojs/markdown-satteri": "^0.4.1",
-    "@astrojs/mdx": "^8.0.1",
-    "@astrojs/react": "^6.0.5",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/solid-js": "^7.1.0",
-    "@astrojs/vercel": "^11.0.20",
-    "@betterlytics/tracker": "^0.2.3",
-    "@fontsource-variable/inter": "^5.3.0",
-    "@tailwindcss/typography": "^0.5.4",
+    "@astrojs/markdown-satteri": "^0.5.0",
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/react": "^7.1.10",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/solid-js": "^8.0.1",
+    "@astrojs/vercel": "^12.0.1",
+    "@betterlytics/tracker": "^0.2.4",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.3",
-    "@tobyg74/tiktok-api-dl": "^1.1.4",
-    "@types/react": "^19.3.0",
+    "@tobyg74/tiktok-api-dl": "^1.4.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.3.2",
+    "astro": "^7.5.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
-    "solid-js": "^1.9.17",
+    "solid-js": "^2.0.5",
     "solid-toast": "^0.5.0",
     "tailwindcss": "^4.3.3",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   },
   "allowScripts": {
     "esbuild": true
   },
   "devDependencies": {
-    "prettier": "^3.9.8",
+    "prettier": "^3.10.2",
     "prettier-plugin-astro": "^1.0.1",
     "prettier-plugin-tailwindcss": "^0.8.1"
   }
